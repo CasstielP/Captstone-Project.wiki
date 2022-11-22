@@ -11,18 +11,18 @@ Carbs&Me, a video-sharing service, is a website for users to share videos, see o
 
 ## 2. Hosting on Render
 
-## 3. Videos
+## 3. Videos (CRUD)
 * Logged in users can upload videos. 
 * Logged in users can edit and delete their own videos.
 * Logged in and logged out users can videos all available videos as well as the video detail page to watch the video.
 
-## 4. Comments
+## 4. Comments (CRUD)
 * Logged in users can post comments on videos(not including their own). 
 * Logged in users can edit and delete their own comments.
 * Logged in and logged out users can view the comments on a video.
 
 
-## 5. Likes 
+## 5. Likes (CRUD)
 Logged in users can like or unlike on videos and comments.
 logged in users can remove like or unlike of videos or comments by click on the buttons again.
 the amount of likes and unlikes will be displayed as numbers along side of the videos and comment components. 
@@ -30,7 +30,7 @@ the amount of likes and unlikes will be displayed as numbers along side of the v
 ## 6. Search bars 
 logged in users and logged out users can use search bar to search for videos with titles that are part, or of the input typed in the search bar
 
-## 7. subscribe
+## 7. subscribe (CRD)
 Logged in users can subscribe and unsubscribe to the channel (other user' account) 
 
 ## 8. menu bar

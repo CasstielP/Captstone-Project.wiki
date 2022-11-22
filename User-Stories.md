@@ -37,7 +37,7 @@
     * I can log out of my account and be redirected to a page displaying recent FauxTweets.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## videos
 
 ### Create Videos
 
@@ -70,3 +70,42 @@
   * When I'm on the `/profile` page:
     * I can click "Delete" to permanently delete a video I have uploaded.
      
+
+
+## Comments 
+
+### Create Comments
+* As a logged in user, I want to be able to create new comments.
+  * When I'm on the `/videos/:videoId` page:
+    * I can create and submit a new comment under the video in the comment section.
+      * So that I can share my thoughts about the video on the internet.
+
+
+### Viewing comments
+
+* As a logged in _or_ logged out user, I want to be able to view all the comments on the video detail page.
+  * When I'm on the `/` page:
+    * I can view all the comments available for that particular video.
+
+
+* As a logged in user, I want to be able to view all the comments I made to all the videos in the profile page.
+  * When I'm on the `/profile` page:
+    * I can see all the comments I made to all the videos.
+
+
+### Updating comments
+
+* As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment on the video detail page as well as on the profile page.
+  * When I'm on the `/profile`:
+    * I can click "Edit" to make permanent changes to the comments I have uploaded.
+  * When I'm on the `/videos/:videoId`:
+    * I can click "Edit" to make permanent changes to the comments I have uploaded.
+
+
+### Deleting video
+
+* As a logged in user, I want to be able to delete my comment by clicking a Delete button associated with that comment on the profile page as well as the video detail page.
+  * When I'm on the `/profile` page:
+    * I can click "Delete" to permanently delete a comment I have uploaded.
+  * When I'm on the `/videos/:videoId` page:
+    * I can click "Delete" to permanently delete a comment I have uploaded.

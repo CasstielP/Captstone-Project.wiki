@@ -31,10 +31,10 @@ the amount of likes and unlikes will be displayed as numbers along side of the v
 logged in users and logged out users can use search bar to search for videos with titles that are part, or of the input typed in the search bar
 
 ## 7. subscribe
-Logged in users can subscribe and un-subscribe to channel (other user account) 
+Logged in users can subscribe and unsubscribe to the channel (other user' account) 
 
-## menu bar
-Menu bar will be display on the left side of the web page that has clickable icons that direct users to pages such as liked-videos, 
+## 8. menu bar
+The menu bar will be displayed on the left side of the web page that has clickable icons that direct users to pages such as liked videos, your videos(videos of current user), and subscriptions(channels that user subscribed to) 
 
 
 

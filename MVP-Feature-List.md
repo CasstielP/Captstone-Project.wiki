@@ -22,6 +22,20 @@ Carbs&Me, a video-sharing service, is a website for users to share videos, see o
 * Logged in and logged out users can view the comments on a video.
 
 
+## 5. Likes 
+Logged in users can like or unlike on videos and comments.
+logged in users can remove like or unlike of videos or comments by click on the buttons again.
+the amount of likes and unlikes will be displayed as numbers along side of the videos and comment components. 
+
+## 6. Search bars 
+logged in users and logged out users can use search bar to search for videos with titles that are part, or of the input typed in the search bar
+
+## 7. subscribe
+Logged in users can subscribe and un-subscribe to channel (other user account) 
+
+## menu bar
+Menu bar will be display on the left side of the web page that has clickable icons that direct users to pages such as liked-videos, 
+
 
 
 

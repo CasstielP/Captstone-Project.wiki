@@ -38,7 +38,7 @@
 `PUT /api/videos/:videoId`
 * Edits the information for one video
 
-`DELETE /api/characters/:videoId`
+`DELETE /api/videos/:videoId`
 * Deletes a video
 
 

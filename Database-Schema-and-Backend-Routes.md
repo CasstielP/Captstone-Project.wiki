@@ -35,7 +35,7 @@
 `GET /api/videos/:videoId`
 * Returns the information for one video
 
-`PUT /api/characters/:videoId`
+`PUT /api/videos/:videoId`
 * Edits the information for one video
 
 `DELETE /api/characters/:videoId`

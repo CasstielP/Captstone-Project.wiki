@@ -47,7 +47,7 @@
 `GET /api/comments/videos/:videoId`
 * Returns all comments of a video
 
-`POST /api/comments/videos/:videoId`
+`POST /api/comments`
 * create a new comments
 
 `GET /api/comments/users/:userId`

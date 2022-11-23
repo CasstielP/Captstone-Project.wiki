@@ -50,7 +50,7 @@
 `POST /api/comments/videos/:videoId`
 * create a new comments
 
-`GET /api/comments/:userId`
+`GET /api/comments/users/:userId`
 * Returns the comments made from one user
 
 `PUT /api/comments/:commentId`

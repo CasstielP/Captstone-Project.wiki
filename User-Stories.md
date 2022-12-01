@@ -88,11 +88,6 @@
     * I can view all the comments available for that particular video.
 
 
-* As a logged in user, I want to be able to view all the comments I made to all the videos in the profile page.
-  * When I'm on the `/profile` page:
-    * I can see all the comments I made to all the videos.
-
-
 ### Updating comments
 
 * As a logged in user, I want to be able to edit my comments by clicking an Edit button associated with the comment on the video detail page as well as on the profile page.
